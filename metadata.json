@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Shop Website",
+  "description": "A fully responsive, highly interactive frontend coffee shop website with cart, reservation, dark mode, favorites, and animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
